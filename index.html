@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cetrak Cetrek Lampu</title>
+
+    <!-- CDN TAILWIND -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- FLOWBITE CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body
+    class="bg-gradient-to-br from-gray-900 via-gray-800 to-black flex items-center justify-center min-h-screen relative overflow-hidden text-white"
+  >
+    <!-- JUDUL -->
+    <div class="absolute top-10 text-center w-full">
+      <h1
+        class="text-3xl font-bold text-yellow-400 tracking-widest drop-shadow-lg"
+      >
+        ⚡ Cetrak Cetrek Lampu ⚡
+      </h1>
+    </div>
+
+    <div class="flex gap-10">
+      <!-- LAMPU 1 -->
+      <div
+        class="bg-white/10 backdrop-blur-lg p-5 rounded-2xl shadow-xl text-center border border-white/20 hover:scale-105 transition-all duration-300"
+      >
+        <img
+          src="assets/images/Off.png"
+          alt="Lampu 1"
+          id="lampu1"
+          class="w-32 mx-auto mb-3 drop-shadow-[0_0_20px_rgba(255,255,0,0.3)] transition-all duration-300"
+        />
+
+        <!-- TOGGLE -->
+        <label class="inline-flex items-center cursor-pointer mb-3">
+          <input
+            type="checkbox"
+            id="default-toggle1"
+            class="sr-only peer"
+            onchange="saklar()"
+          />
+          <div
+            class="w-12 h-6 bg-gray-600 rounded-full peer-checked:bg-yellow-400 relative transition-all duration-300 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:h-5 after:w-5 after:rounded-full after:transition-all after:shadow-md peer-checked:after:translate-x-6"
+          ></div>
+        </label>
+      </div>
+
+      <!-- LAMPU 2 -->
+      <div
+        class="bg-white/10 backdrop-blur-lg p-5 rounded-2xl shadow-xl text-center border border-white/20 hover:scale-105 transition-all duration-300"
+      >
+        <img
+          src="assets/images/Off.png"
+          alt="Lampu 2"
+          id="lampu2"
+          class="w-32 mx-auto mb-3 drop-shadow-[0_0_20px_rgba(255,255,0,0.3)] transition-all duration-300"
+        />
+
+        <!-- TOGGLE -->
+        <label class="inline-flex items-center cursor-pointer mb-3">
+          <input
+            type="checkbox"
+            id="default-toggle2"
+            class="sr-only peer"
+            onchange="saklar()"
+          />
+          <div
+            class="w-12 h-6 bg-gray-600 rounded-full peer-checked:bg-yellow-400 relative transition-all duration-300 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:h-5 after:w-5 after:rounded-full after:transition-all after:shadow-md peer-checked:after:translate-x-6"
+          ></div>
+        </label>
+      </div>
+
+      <!-- LAMPU 3 -->
+      <div
+        class="bg-white/10 backdrop-blur-lg p-5 rounded-2xl shadow-xl text-center border border-white/20 hover:scale-105 transition-all duration-300"
+      >
+        <img
+          src="assets/images/Off.png"
+          alt="Lampu 3"
+          id="lampu3"
+          class="w-32 mx-auto mb-3 drop-shadow-[0_0_20px_rgba(255,255,0,0.3)] transition-all duration-300"
+        />
+
+        <!-- TOGGLE -->
+        <label class="inline-flex items-center cursor-pointer mb-3">
+          <input
+            type="checkbox"
+            id="default-toggle3"
+            class="sr-only peer"
+            onchange="saklar()"
+          />
+          <div
+            class="w-12 h-6 bg-gray-600 rounded-full peer-checked:bg-yellow-400 relative transition-all duration-300 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:h-5 after:w-5 after:rounded-full after:transition-all after:shadow-md peer-checked:after:translate-x-6"
+          ></div>
+        </label>
+      </div>
+    </div>
+
+    <div
+      class="absolute w-96 h-96 bg-yellow-400 opacity-20 blur-3xl rounded-full -z-10"
+    ></div>
+
+    <!-- LINK JS -->
+    <script src="script.js"></script>
+
+    <!-- FLOWBITE JS -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+  </body>
+</html>
